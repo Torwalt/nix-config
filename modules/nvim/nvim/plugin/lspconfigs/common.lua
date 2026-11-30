@@ -6,7 +6,7 @@ vim.lsp.config('*', {
     capabilities = cmp_caps,
 })
 
-vim.lsp.set_log_level("warn")
+vim.lsp.log.set_level("warn")
 
 -- Brings the editor to the state of a fresh start after the files changed under it, e.g. after a branch switch.
 -- Stops every LSP client first and drops the diagnostics it published: Neovim clears a stopped client's diagnostics
