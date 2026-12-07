@@ -9,6 +9,7 @@
 let
   homeDirectory = "/home/ada";
   unstable = with pkgs-unstable; [ codex ];
+  aca = pkgs.callPackage ../../modules/aca/derivation.nix { };
 
   workFe = pkgs.writeShellScriptBin "work-fe" ''
     #!/usr/bin/env bash
@@ -112,6 +113,7 @@ in
         postgresql
         _1password-cli
         azure-cli
+        aca
         pulumi-bin
         git-lfs
         typescript
